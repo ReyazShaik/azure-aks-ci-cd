@@ -19,7 +19,7 @@ jobs:
       with:
         creds: ${{ secrets.AZURE_CREDENTIALS }}
 
-    # Login to ACR
+    # Login to ACR.
     - run: az acr login --name ${{ secrets.ACR_NAME }}
 
     # Build & Push (amd64 enforced)
